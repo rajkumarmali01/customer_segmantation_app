@@ -2,10 +2,12 @@ import streamlit as st
 import pandas as pd
 import joblib
 
+import utils.transport
+import utils.session
 model = joblib.load('customer_segmentation_model.pkl')
 scaler = joblib.load('scaler.pkl')
 
-st.title("🧠 Customer Segmentation App for Maruti Agency")
+st.title("🧠 Customer Segmentation App for Maruti Agency Super Market")
 
 uploaded_file = st.file_uploader("📁 Upload your CSV file", type=["csv"])
 if uploaded_file is not None:
